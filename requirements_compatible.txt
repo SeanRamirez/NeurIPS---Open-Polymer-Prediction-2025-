@@ -1,0 +1,29 @@
+# Core data science libraries
+numpy
+pandas
+scipy
+
+# Machine learning
+scikit-learn
+xgboost
+lightgbm
+
+# Molecular chemistry libraries
+rdkit-pypi
+
+# Visualization
+matplotlib
+seaborn
+
+# Jupyter and development
+jupyter
+ipykernel
+notebook
+
+# Utilities
+tqdm
+joblib
+
+# Data handling
+openpyxl
+xlrd
